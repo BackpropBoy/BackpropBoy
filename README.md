@@ -14,7 +14,7 @@ Passionate about AI/ML and building things with Python.
 - Libraries: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
 
 ## 🚀 Projects
-- **EuroSAT Land-Cover Classifier** (in progress) — PyTorch model on Sentinel-2 satellite images: a CNN from scratch and my own ResNet-18, comparing RGB, RGB+NIR and all 13 bands
+- **[EuroSAT Land-Cover Classifier](https://github.com/BackpropBoy/eurosat-project)** (in progress) — PyTorch model on Sentinel-2 satellite images: a CNN from scratch and my own ResNet-18, comparing RGB, RGB+NIR and all 13 bands
 - **CLIP Domain-Shift Study** (in progress) — zero-shot and few-shot CLIP on satellite images (EuroSAT, RESISC45), testing false-colour band composites
 
 ## 📜 Certifications
