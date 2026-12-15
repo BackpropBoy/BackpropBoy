@@ -5,7 +5,7 @@ Passionate about AI/ML and building things with Python.
 
 ## 🎓 Education
 - B.E. Electronics and Communication Engineering
-  Vinayaka Mission's KVEC, Salem (2022–2026)
+
 
 ## 🛠️ Skills
 - Python, Data Science
