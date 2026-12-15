@@ -14,9 +14,8 @@ Passionate about AI/ML and building things with Python.
 - Libraries: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
 
 ## 🚀 Projects
-- **Flight Price Prediction** — Random Forest model with ~88% R²
-- **Ames Housing EDA** — Feature engineering, missing value handling
-- **Sentiment Analyzer** — Rule-based NLP tool using VADER
+- **EuroSAT Land-Cover Classifier** (in progress) — PyTorch model on Sentinel-2 satellite images: a CNN from scratch and my own ResNet-18, comparing RGB, RGB+NIR and all 13 bands
+- **CLIP Domain-Shift Study** (in progress) — zero-shot and few-shot CLIP on satellite images (EuroSAT, RESISC45), testing false-colour band composites
 
 ## 📜 Certifications
 - [CS50P - Introduction to Programming with Python](https://cs50.harvard.edu/certificates/3b35873e-8ed7-46ca-a364-ffb0055f1008) — Harvard University, 2026
